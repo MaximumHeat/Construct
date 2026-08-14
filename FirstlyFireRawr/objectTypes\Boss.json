@@ -1,0 +1,60 @@
+{
+	"name": "Boss",
+	"plugin-id": "Sprite",
+	"sid": 140460138261365,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1200,
+						"height": 1200,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 4112564,
+						"collisionPoly": {
+							"points": [
+								0.37,
+								0.43,
+								0.45,
+								0.44,
+								0.59,
+								0.6,
+								0.49,
+								0.81,
+								0.44,
+								0.82,
+								0.38,
+								0.8,
+								0.35,
+								0.68,
+								0.35,
+								0.55
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 848432272347295,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

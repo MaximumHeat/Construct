@@ -1,0 +1,158 @@
+{
+	"name": "Event sheet 1",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-tick",
+					"objectClass": "System",
+					"sid": 267773383873876
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position-to-another-object",
+					"objectClass": "PlayerAnim",
+					"sid": 352192434563556,
+					"parameters": {
+						"object": "PlayerBox",
+						"image-point-optional": "0"
+					}
+				}
+			],
+			"sid": 274222027703026
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 230608457394091
+				}
+			],
+			"actions": [
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 154896312495584,
+					"parameters": {
+						"audio-file": {
+							"path": "Duke Dumont - Ocean Drive"
+						},
+						"loop": "looping",
+						"volume": "3",
+						"stereo-pan": "3",
+						"tag-optional": "\"BackgroundMusic\""
+					}
+				}
+			],
+			"sid": 108453632773191
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "PlayerBox",
+					"sid": 475570387810860,
+					"parameters": {
+						"object": "Lava"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "restart-layout",
+					"objectClass": "System",
+					"sid": 755256839913076
+				}
+			],
+			"sid": 530138059110826
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-x-seconds",
+					"objectClass": "System",
+					"sid": 955670068264110,
+					"parameters": {
+						"interval-seconds": "1.5"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "spawn-another-object",
+					"objectClass": "Boss",
+					"sid": 146031974575910,
+					"parameters": {
+						"object": "fireball",
+						"layer": "0",
+						"image-point": "0",
+						"create-hierarchy": false,
+						"template-name": "\"shoot-fireball\""
+					}
+				},
+				{
+					"id": "set-angle-toward-position",
+					"objectClass": "fireball",
+					"sid": 451415655426352,
+					"parameters": {
+						"x": "PlayerBox.X",
+						"y": "PlayerBox.Y"
+					}
+				}
+			],
+			"sid": 539661174855251
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "PlayerBox",
+					"sid": 806728126505002,
+					"parameters": {
+						"object": "fireball"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "restart-layout",
+					"objectClass": "System",
+					"sid": 117270669842744
+				}
+			],
+			"sid": 939194415469449
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "Sprite19",
+					"sid": 389640262549738,
+					"parameters": {
+						"object": "PlayerBox"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-visible",
+					"objectClass": "WinText",
+					"sid": 610352321795443,
+					"parameters": {
+						"visibility": "visible"
+					}
+				}
+			],
+			"sid": 892823659645736
+		}
+	],
+	"sid": 510218999924088
+}
